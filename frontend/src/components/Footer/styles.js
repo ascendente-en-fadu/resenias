@@ -24,7 +24,7 @@ const styles = {
     flex: 1,
     textAlign: 'end',
   },
-  logout: {
+  pageLink: {
     color: Colors.lightGray,
   },
   icon: {

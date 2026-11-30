@@ -5,6 +5,7 @@ import {
   CareersScreen,
   ErrorScreen,
   LoginScreen,
+  PrivacyScreen,
   ReviewsScreen,
 } from '../screens';
 import PublicRoute from './PublicRoute';
@@ -50,6 +51,7 @@ const CustomRouter = () => {
         <Routes>
           <Route path='*' element={<Navigate to='/error' />} />
           <Route path='/error' element={<ErrorScreen />} />
+          <Route path='/privacidad' element={<PrivacyScreen />} />
         </Routes>
       ) : (
         <Routes>
@@ -85,6 +87,7 @@ const CustomRouter = () => {
               </ProtectedRoute>
             }
           />
+          <Route path='/privacidad' element={<PrivacyScreen />} />
           <Route path='/logout' element={<LogoutRoute />} />
         </Routes>
       )}
