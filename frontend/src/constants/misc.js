@@ -9,5 +9,4 @@ export const RATES = [
   { id: -1, name: 'Ni idea' },
 ];
 
-// TODO: replace with the real contact email used in the privacy policy
 export const CONTACT_EMAIL = 'ascendenteenfadu@gmail.com';
