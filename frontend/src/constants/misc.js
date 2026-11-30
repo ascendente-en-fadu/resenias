@@ -10,4 +10,4 @@ export const RATES = [
 ];
 
 // TODO: replace with the real contact email used in the privacy policy
-export const CONTACT_EMAIL = 'COMPLETAR-EMAIL-DE-CONTACTO';
+export const CONTACT_EMAIL = 'ascendenteenfadu@gmail.com';
