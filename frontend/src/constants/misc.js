@@ -8,3 +8,5 @@ export const RATES = [
   { id: 0, name: 'Bajo nivel' },
   { id: -1, name: 'Ni idea' },
 ];
+
+export const CONTACT_EMAIL = 'ascendenteenfadu@gmail.com';
